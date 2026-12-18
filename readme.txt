@@ -1,4 +1,4 @@
-utaSuffixier - небольшая программа позволяющая дописывать/удалять суффиксы/префиксы в готовое ото 
+utaSuffixier - небольшая программа позволяющая дописывать/удалять/заменять суффиксы/префиксы в готовое ото 
 
 уже существует такая программа, но мне она показалась немного неудобной
 
@@ -7,7 +7,7 @@ utaSuffixier - небольшая программа позволяющая до
 впишите всё что попросит у вас приложение
 готово!
 
-utaSuffixier is a small program that allows you to add/remove suffixes/prefixes to a finished oto
+utaSuffixier is a small program that allows you to add/remove/replace suffixes/prefixes to a finished oto
 
 There is already such a program, but I found it a bit inconvenient
 
